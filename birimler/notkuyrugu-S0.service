@@ -1,0 +1,9 @@
+[Unit]
+Description=Not kuyrugu (S0 taban)
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/notkuyrugu/notkuyrugu.py
+User=notkuyrugu
+
+[Install]
+WantedBy=multi-user.target

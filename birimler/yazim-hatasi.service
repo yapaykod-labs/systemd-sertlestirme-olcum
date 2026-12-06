@@ -1,0 +1,42 @@
+[Unit]
+Description=Not kuyrugu (S10 kimlik)
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/notkuyrugu/notkuyrugu.py
+User=notkuyrugu
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=stric
+StateDirectory=notkuyrugu
+ConfigurationDirectory=notkuyrugu
+ProtectHome=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+ProcSubset=pid
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictSUIDSGID=yes
+LockPersonality=yes
+RestrictRealtime=yes
+RemoveIPC=yes
+RestrictNamespaces=yes
+MemoryDenyWriteExecute=yes
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged @resources
+SystemCallArchitectures=native
+SystemCallErrorNumber=EPERM
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+IPAddressAllow=localhost
+IPAddressDeny=any
+DynamicUser=yes
+UMask=0077
+PrivateUsers=yes
+
+[Install]
+WantedBy=multi-user.target

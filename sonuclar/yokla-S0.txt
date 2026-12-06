@@ -1,0 +1,12 @@
+ev-oku                 AÇIK   okundu: sahte-anahtar-1234
+ev-yaz                 AÇIK
+run-dizini-yaz         AÇIK
+baska-tmp-gor          AÇIK   başka sürecin dosyası görünüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          AÇIK
+setuid-sudo            AÇIK   setuid çalıştı, sudo kendi kararını verdi: sudo: interactive authentication is required
+user-namespace         AÇIK   yeni user namespace açıldı
+wx-bellek              AÇIK   yazılabilir+çalıştırılabilir sayfa alındı
+surec-listesi          AÇIK   130 süreç görünüyor
+dev-dizini             AÇIK   /dev içinde 189 girdi
+ptrace                 AÇIK   ptrace(PTRACE_TRACEME) başarılı

@@ -1,0 +1,12 @@
+ev-oku                 AÇIK   okundu: sahte-anahtar-1234
+ev-yaz                 AÇIK
+run-dizini-yaz         AÇIK
+baska-tmp-gor          KAPALI FileNotFoundError: /tmp/yk-baska-servis.txt görünmüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          AÇIK
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         AÇIK   yeni user namespace açıldı
+wx-bellek              AÇIK   yazılabilir+çalıştırılabilir sayfa alındı
+surec-listesi          AÇIK   51 süreç görünüyor
+dev-dizini             AÇIK   /dev içinde 189 girdi
+ptrace                 AÇIK   ptrace(PTRACE_TRACEME) başarılı

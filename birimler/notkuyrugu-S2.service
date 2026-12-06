@@ -1,0 +1,11 @@
+[Unit]
+Description=Not kuyrugu (S2 PrivateTmp)
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/notkuyrugu/notkuyrugu.py
+User=notkuyrugu
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

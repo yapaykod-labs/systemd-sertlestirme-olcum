@@ -1,0 +1,11 @@
+rc=0
+/home/<kullanici>/yk-deneme/birimler/yazim-hatasi.service:9: Failed to parse ProtectSystem=stric, ignoring: Invalid argument
+/home/<kullanici>/yk-deneme/birimler/yazim-hatasi.service:9: Failed to parse ProtectSystem=stric, ignoring: Invalid argument
+✓ ProtectSystem=                                              Service has strict read-only access to the OS file hierarchy                   
+→ Overall exposure level for yazim-hatasi.service: 0.9 SAFE 😀
+/home/<kullanici>/yk-deneme/birimler/yazim-hatasi-S9.service:9: Failed to parse ProtectSystem=stric, ignoring: Invalid argument
+✗ ProtectSystem=                                              Service has full access to the OS file hierarchy                                    0.2
+→ Overall exposure level for yazim-hatasi-S9.service: 1.3 OK 🙂
+/home/<kullanici>/yk-deneme/birimler/yazim-hatasi2-S9.service:9: Unknown key 'ProtecSystem' in section [Service], ignoring.
+✗ ProtectSystem=                                              Service has full access to the OS file hierarchy                                    0.2
+→ Overall exposure level for yazim-hatasi2-S9.service: 1.3 OK 🙂

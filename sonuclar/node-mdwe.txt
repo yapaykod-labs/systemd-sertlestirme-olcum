@@ -1,0 +1,9 @@
+
+
+#
+# Fatal error in , line 0
+# Check failed: 12 == (*__errno_location ()).
+#
+#
+#
+rc=255

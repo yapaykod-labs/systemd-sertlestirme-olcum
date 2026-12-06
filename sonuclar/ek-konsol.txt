@@ -1,0 +1,38 @@
+### 1) Çevrimdışı puan oyunları (S10 birimi üzerinde tek değişiklik)
+S10 (temel)                            0.9 SAFE
+ReadWritePaths=/ eklendi               0.9 SAFE
+BindPaths=/etc/shadow eklendi          0.9 SAFE
+PrivateNetwork=yes eklendi             0.5 SAFE
+User ve DynamicUser silindi (root)     1.3 OK
+CapabilityBoundingSet=CAP_SYS_ADMIN    1.2 OK
+ExecStart bash -c ile                  0.9 SAFE
+ExecStartPre=+ (root) eklendi          0.9 SAFE
+S0 biriminden User silindi (root)      9.4 UNSAFE
+### 2) user manager: ProtectHome=yes kendi durum dizinini de gizler
+STATE_DIRECTORY=/home/<kullanici>/.local/state/notkuyrugu
+touch: setting times of '/home/<kullanici>/.local/state/notkuyrugu/deneme': Permission denied
+ls: cannot open file '/home/<kullanici>': Permission denied
+### 3) user manager: IPAddressDeny=any ve ProtectProc=invisible
+IPAddressDeny=any       : tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+PrivateNetwork=yes      : tcp-127-baglan         KAPALI ConnectionRefusedError: [Errno 111] Connection refused
+ProtectProc=invisible   : surec-listesi          AÇIK   85 süreç görünüyor
+ayarsız                 : surec-listesi          AÇIK   83 süreç görünüyor
+### 4) PrivateNetwork=yes servisi dışarıdan erişilemez yapar
+durum: active
+curl: (7) Failed to connect to 127.0.0.1 port 18080 after 0 ms: Could not connect to server
+### 5) SystemCallFilter: SystemCallErrorNumber verilmezse çağrıyı yapan süreç öldürülür
+filtre yok                       : çocuk süreç normal bitti, çıkış kodu 0
+SystemCallFilter=@system-service : çocuk süreç sinyalle öldü: SIGSYS
++ SystemCallErrorNumber=EPERM    : ptrace                 KAPALI PermissionError: ptrace: Operation not permitted
+### 6) MemoryDenyWriteExecute ve ctypes geri çağırması
+ayarsız   : qsort geri çağırma ile: [1, 3, 5, 7, 9]
+MDWE=yes  : qsort geri çağırma ile: [1, 3, 5, 7, 9]
+node ayarsız   : node çalıştı v24.22.1
+node MDWE=yes  : 12: 0x7aa4b142a601  [/usr/lib/x86_64-linux-gnu/libc.so.6] 13: 0x7aa4b142a718 __libc_start_main [/usr/lib/x86_64-linux-gnu/libc.so.6] 14: 0x7f66be _start [/usr/local/bin/node] 
+### 7) S10 biriminde puanı hâlâ düşüren maddeler
+✗ RootDirectory=/RootImage=                                   Service runs within the host's root directory                                       0.1
+✗ RestrictAddressFamilies=~AF_UNIX                            Service may allocate local sockets                                                  0.1
+✗ RestrictAddressFamilies=~AF_(INET|INET6)                    Service may allocate Internet sockets                                               0.3
+✗ PrivateNetwork=                                             Service has access to the host's network                                            0.5
+✗ DeviceAllow=                                                Service has a device ACL with some special devices: char-rtc:r                      0.1
+✗ IPAddressDeny=                                              Service defines IP address allow list with only localhost entries                   0.1

@@ -1,0 +1,4 @@
+### 5) SystemCallFilter: SystemCallErrorNumber verilmezse çağrıyı yapan süreç öldürülür
+filtre yok                       : çocuk süreç normal bitti, çıkış kodu 0
+SystemCallFilter=@system-service : çocuk süreç sinyalle öldü: SIGSYS
++ SystemCallErrorNumber=EPERM    : ptrace                 KAPALI PermissionError: ptrace: Operation not permitted

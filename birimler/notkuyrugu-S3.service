@@ -1,0 +1,14 @@
+[Unit]
+Description=Not kuyrugu (S3 ProtectSystem=strict)
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/notkuyrugu/notkuyrugu.py
+User=notkuyrugu
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+StateDirectory=notkuyrugu
+ConfigurationDirectory=notkuyrugu
+
+[Install]
+WantedBy=multi-user.target

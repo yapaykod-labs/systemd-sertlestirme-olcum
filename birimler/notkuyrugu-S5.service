@@ -1,0 +1,24 @@
+[Unit]
+Description=Not kuyrugu (S5 cekirdek+cihaz)
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/notkuyrugu/notkuyrugu.py
+User=notkuyrugu
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+StateDirectory=notkuyrugu
+ConfigurationDirectory=notkuyrugu
+ProtectHome=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+ProcSubset=pid
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,4 @@
+### 2) user manager: ProtectHome=yes kendi durum dizinini de gizler
+STATE_DIRECTORY=/home/<kullanici>/.local/state/notkuyrugu
+touch: setting times of '/home/<kullanici>/.local/state/notkuyrugu/deneme': Permission denied
+ls: cannot open file '/home/<kullanici>': Permission denied

@@ -1,0 +1,8 @@
+--- ayarsız
+ev-oku       AÇIK    okundu: sahte-anahtar-1234
+setuid       AÇIK    sudo çalıştı: sudo: interactive authentication is required
+wx-bellek    AÇIK    W+X sayfa alındı
+--- NoNewPrivileges=yes ProtectHome=tmpfs MemoryDenyWriteExecute=yes
+ev-oku       KAPALI  FileNotFoundError: No such file or directory
+setuid       KAPALI  PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+wx-bellek    KAPALI  PermissionError: Permission denied

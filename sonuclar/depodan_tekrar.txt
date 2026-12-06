@@ -1,0 +1,49 @@
+adimlar=0
+adim	puan	durum	saglik	not	not_sayisi	acik_yoklama
+S0 taban	9.0	active	ok deney-kuyrugu	eklendi	1	12
+S1 NoNewPrivileges	8.8	active	ok deney-kuyrugu	eklendi	2	11
+S2 PrivateTmp	8.7	active	ok deney-kuyrugu	eklendi	3	10
+S3 ProtectSystem=strict	8.5	active	ok deney-kuyrugu	eklendi	4	10
+S4 ProtectHome	8.3	active	ok deney-kuyrugu	eklendi	5	7
+S5 cekirdek+cihaz	6.3	active	ok deney-kuyrugu	eklendi	6	6
+S6 yetenekler	4.2	active	ok deney-kuyrugu	eklendi	7	6
+S7 namespace+W^X	3.4	active	ok deney-kuyrugu	eklendi	8	4
+S8 syscall	1.7	active	ok deney-kuyrugu	eklendi	9	3
+S9 ag	1.1	active	ok deney-kuyrugu	eklendi	10	2
+S10 kimlik	0.9	active	ok deney-kuyrugu	eklendi	11	2
+### 1) Çevrimdışı puan oyunları (S10 birimi üzerinde tek değişiklik)
+S10 (temel)                            0.9 SAFE
+ReadWritePaths=/ eklendi               0.9 SAFE
+BindPaths=/etc/shadow eklendi          0.9 SAFE
+PrivateNetwork=yes eklendi             0.5 SAFE
+User ve DynamicUser silindi (root)     1.3 OK
+CapabilityBoundingSet=CAP_SYS_ADMIN    1.2 OK
+ExecStart bash -c ile                  0.9 SAFE
+ExecStartPre=+ (root) eklendi          0.9 SAFE
+S0 biriminden User silindi (root)      9.4 UNSAFE
+### 2) user manager: ProtectHome=yes kendi durum dizinini de gizler
+--- son birimin ayarları
+anonim W+X             KAPALI  Permission denied
+memfd üzerinden R+X    AÇIK
+/dev/shm üzerinden R+X AÇIK
+--- + SystemCallFilter=~memfd_create + InaccessiblePaths=-/dev/shm
+anonim W+X             KAPALI  Permission denied
+memfd üzerinden R+X    KAPALI  Operation not permitted
+/dev/shm üzerinden R+X KAPALI  Permission denied
+--- servis bu iki satırla çalışıyor mu?
+ok deney-kuyrugu
+eklendi
+baslatma tur1 ayarsız: medyan=16.2 ms  p90=17.3 ms  n=30
+baslatma tur1 sertleştirilmiş: medyan=82.6 ms  p90=88.4 ms  n=30
+baslatma tur2 ayarsız: medyan=14.7 ms  p90=16.2 ms  n=30
+baslatma tur2 sertleştirilmiş: medyan=78.2 ms  p90=90.1 ms  n=30
+istek tur1 ayarsiz: n=3000 medyan=293 µs p95=383 µs
+istek tur1 sert: n=3000 medyan=283 µs p95=366 µs
+istek tur2 sert: n=3000 medyan=281 µs p95=362 µs
+istek tur2 ayarsiz: n=3000 medyan=292 µs p95=398 µs
+istek tur3 ayarsiz: n=3000 medyan=273 µs p95=330 µs
+istek tur3 sert: n=3000 medyan=286 µs p95=366 µs
+istek tur4 sert: n=3000 medyan=278 µs p95=340 µs
+istek tur4 ayarsiz: n=3000 medyan=281 µs p95=358 µs
+istek tur5 ayarsiz: n=3000 medyan=288 µs p95=375 µs
+istek tur5 sert: n=3000 medyan=280 µs p95=361 µs

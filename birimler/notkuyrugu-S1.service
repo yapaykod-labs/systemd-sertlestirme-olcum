@@ -1,0 +1,10 @@
+[Unit]
+Description=Not kuyrugu (S1 NoNewPrivileges)
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/notkuyrugu/notkuyrugu.py
+User=notkuyrugu
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

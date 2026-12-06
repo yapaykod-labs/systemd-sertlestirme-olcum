@@ -1,0 +1,5 @@
+### 3) user manager: IPAddressDeny=any ve ProtectProc=invisible
+IPAddressDeny=any       : tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+PrivateNetwork=yes      : tcp-127-baglan         KAPALI ConnectionRefusedError: [Errno 111] Connection refused
+ProtectProc=invisible   : surec-listesi          AÇIK   85 süreç görünüyor
+ayarsız                 : surec-listesi          AÇIK   83 süreç görünüyor

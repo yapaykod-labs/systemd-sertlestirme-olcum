@@ -1,0 +1,7 @@
+== son.service
+→ Overall exposure level for son.service: 0.9 SAFE 😀
+== son-ek.service
+→ Overall exposure level for son-ek.service: 0.9 SAFE 😀
+10:ConfigurationDirectory=notkuyrugu::ro
+33:SystemCallFilter=~memfd_create
+34:InaccessiblePaths=-/dev/shm

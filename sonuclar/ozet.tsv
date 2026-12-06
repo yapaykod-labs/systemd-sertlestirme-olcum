@@ -1,0 +1,12 @@
+adim	puan	durum	saglik	not	not_sayisi	acik_yoklama
+S0 taban	9.0	active	ok deney-kuyrugu	eklendi	1	12
+S1 NoNewPrivileges	8.8	active	ok deney-kuyrugu	eklendi	2	11
+S2 PrivateTmp	8.7	active	ok deney-kuyrugu	eklendi	3	10
+S3 ProtectSystem=strict	8.5	active	ok deney-kuyrugu	eklendi	4	10
+S4 ProtectHome	8.3	active	ok deney-kuyrugu	eklendi	5	7
+S5 cekirdek+cihaz	6.3	active	ok deney-kuyrugu	eklendi	6	6
+S6 yetenekler	4.2	active	ok deney-kuyrugu	eklendi	7	6
+S7 namespace+W^X	3.4	active	ok deney-kuyrugu	eklendi	8	4
+S8 syscall	1.7	active	ok deney-kuyrugu	eklendi	9	3
+S9 ag	1.1	active	ok deney-kuyrugu	eklendi	10	2
+S10 kimlik	0.9	active	ok deney-kuyrugu	eklendi	11	2

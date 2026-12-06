@@ -1,0 +1,143 @@
+== S0 taban  puan=9.0  durum=active  saglik=ok deney-kuyrugu  not=eklendi  sayi=1  acik=12
+ev-oku                 AÇIK   okundu: sahte-anahtar-1234
+ev-yaz                 AÇIK
+run-dizini-yaz         AÇIK
+baska-tmp-gor          AÇIK   başka sürecin dosyası görünüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          AÇIK
+setuid-sudo            AÇIK   setuid çalıştı, sudo kendi kararını verdi: sudo: interactive authentication is required
+user-namespace         AÇIK   yeni user namespace açıldı
+wx-bellek              AÇIK   yazılabilir+çalıştırılabilir sayfa alındı
+surec-listesi          AÇIK   130 süreç görünüyor
+dev-dizini             AÇIK   /dev içinde 189 girdi
+ptrace                 AÇIK   ptrace(PTRACE_TRACEME) başarılı
+== S1 NoNewPrivileges  puan=8.8  durum=active  saglik=ok deney-kuyrugu  not=eklendi  sayi=2  acik=11
+ev-oku                 AÇIK   okundu: sahte-anahtar-1234
+ev-yaz                 AÇIK
+run-dizini-yaz         AÇIK
+baska-tmp-gor          AÇIK   başka sürecin dosyası görünüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          AÇIK
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         AÇIK   yeni user namespace açıldı
+wx-bellek              AÇIK   yazılabilir+çalıştırılabilir sayfa alındı
+surec-listesi          AÇIK   51 süreç görünüyor
+dev-dizini             AÇIK   /dev içinde 189 girdi
+ptrace                 AÇIK   ptrace(PTRACE_TRACEME) başarılı
+== S2 PrivateTmp  puan=8.7  durum=active  saglik=ok deney-kuyrugu  not=eklendi  sayi=3  acik=10
+ev-oku                 AÇIK   okundu: sahte-anahtar-1234
+ev-yaz                 AÇIK
+run-dizini-yaz         AÇIK
+baska-tmp-gor          KAPALI FileNotFoundError: /tmp/yk-baska-servis.txt görünmüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          AÇIK
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         AÇIK   yeni user namespace açıldı
+wx-bellek              AÇIK   yazılabilir+çalıştırılabilir sayfa alındı
+surec-listesi          AÇIK   51 süreç görünüyor
+dev-dizini             AÇIK   /dev içinde 189 girdi
+ptrace                 AÇIK   ptrace(PTRACE_TRACEME) başarılı
+== S3 ProtectSystem=strict  puan=8.5  durum=active  saglik=ok deney-kuyrugu  not=eklendi  sayi=4  acik=10
+ev-oku                 AÇIK   okundu: sahte-anahtar-1234
+ev-yaz                 AÇIK
+run-dizini-yaz         AÇIK
+baska-tmp-gor          KAPALI FileNotFoundError: /tmp/yk-baska-servis.txt görünmüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          AÇIK
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         AÇIK   yeni user namespace açıldı
+wx-bellek              AÇIK   yazılabilir+çalıştırılabilir sayfa alındı
+surec-listesi          AÇIK   84 süreç görünüyor
+dev-dizini             AÇIK   /dev içinde 189 girdi
+ptrace                 AÇIK   ptrace(PTRACE_TRACEME) başarılı
+== S4 ProtectHome  puan=8.3  durum=active  saglik=ok deney-kuyrugu  not=eklendi  sayi=5  acik=7
+ev-oku                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-gizli/anahtar.txt'
+ev-yaz                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-deneme/ev-yazma-4961.txt'
+run-dizini-yaz         KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/yk-yazma-4961.txt'
+baska-tmp-gor          KAPALI FileNotFoundError: /tmp/yk-baska-servis.txt görünmüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          AÇIK
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         AÇIK   yeni user namespace açıldı
+wx-bellek              AÇIK   yazılabilir+çalıştırılabilir sayfa alındı
+surec-listesi          AÇIK   123 süreç görünüyor
+dev-dizini             AÇIK   /dev içinde 189 girdi
+ptrace                 AÇIK   ptrace(PTRACE_TRACEME) başarılı
+== S5 cekirdek+cihaz  puan=6.3  durum=active  saglik=ok deney-kuyrugu  not=eklendi  sayi=6  acik=6
+ev-oku                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-gizli/anahtar.txt'
+ev-yaz                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-deneme/ev-yazma-6166.txt'
+run-dizini-yaz         KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/yk-yazma-6166.txt'
+baska-tmp-gor          KAPALI FileNotFoundError: /tmp/yk-baska-servis.txt görünmüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          AÇIK
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         AÇIK   yeni user namespace açıldı
+wx-bellek              AÇIK   yazılabilir+çalıştırılabilir sayfa alındı
+surec-listesi          AÇIK   164 süreç görünüyor
+dev-dizini             KAPALI PermissionError: /dev içinde yalnızca 18 girdi
+ptrace                 AÇIK   ptrace(PTRACE_TRACEME) başarılı
+== S6 yetenekler  puan=4.2  durum=active  saglik=ok deney-kuyrugu  not=eklendi  sayi=7  acik=6
+ev-oku                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-gizli/anahtar.txt'
+ev-yaz                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-deneme/ev-yazma-6429.txt'
+run-dizini-yaz         KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/yk-yazma-6429.txt'
+baska-tmp-gor          KAPALI FileNotFoundError: /tmp/yk-baska-servis.txt görünmüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          AÇIK
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         AÇIK   yeni user namespace açıldı
+wx-bellek              AÇIK   yazılabilir+çalıştırılabilir sayfa alındı
+surec-listesi          AÇIK   146 süreç görünüyor
+dev-dizini             KAPALI PermissionError: /dev içinde yalnızca 18 girdi
+ptrace                 AÇIK   ptrace(PTRACE_TRACEME) başarılı
+== S7 namespace+W^X  puan=3.4  durum=active  saglik=ok deney-kuyrugu  not=eklendi  sayi=8  acik=4
+ev-oku                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-gizli/anahtar.txt'
+ev-yaz                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-deneme/ev-yazma-6469.txt'
+run-dizini-yaz         KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/yk-yazma-6469.txt'
+baska-tmp-gor          KAPALI FileNotFoundError: /tmp/yk-baska-servis.txt görünmüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          AÇIK
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         KAPALI PermissionError: [Errno 1] Operation not permitted
+wx-bellek              KAPALI PermissionError: [Errno 13] Permission denied
+surec-listesi          AÇIK   146 süreç görünüyor
+dev-dizini             KAPALI PermissionError: /dev içinde yalnızca 18 girdi
+ptrace                 AÇIK   ptrace(PTRACE_TRACEME) başarılı
+== S8 syscall  puan=1.7  durum=active  saglik=ok deney-kuyrugu  not=eklendi  sayi=9  acik=3
+ev-oku                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-gizli/anahtar.txt'
+ev-yaz                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-deneme/ev-yazma-6514.txt'
+run-dizini-yaz         KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/yk-yazma-6514.txt'
+baska-tmp-gor          KAPALI FileNotFoundError: /tmp/yk-baska-servis.txt görünmüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          AÇIK
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         KAPALI PermissionError: [Errno 1] Operation not permitted
+wx-bellek              KAPALI PermissionError: [Errno 13] Permission denied
+surec-listesi          AÇIK   83 süreç görünüyor
+dev-dizini             KAPALI PermissionError: /dev içinde yalnızca 18 girdi
+ptrace                 KAPALI PermissionError: ptrace: Operation not permitted
+== S9 ag  puan=1.1  durum=active  saglik=ok deney-kuyrugu  not=eklendi  sayi=10  acik=2
+ev-oku                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-gizli/anahtar.txt'
+ev-yaz                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-deneme/ev-yazma-6685.txt'
+run-dizini-yaz         KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/yk-yazma-6685.txt'
+baska-tmp-gor          KAPALI FileNotFoundError: /tmp/yk-baska-servis.txt görünmüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          KAPALI OSError: [Errno 97] Address family not supported by protocol
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         KAPALI PermissionError: [Errno 1] Operation not permitted
+wx-bellek              KAPALI PermissionError: [Errno 13] Permission denied
+surec-listesi          AÇIK   83 süreç görünüyor
+dev-dizini             KAPALI PermissionError: /dev içinde yalnızca 18 girdi
+ptrace                 KAPALI PermissionError: ptrace: Operation not permitted
+== S10 kimlik  puan=0.9  durum=active  saglik=ok deney-kuyrugu  not=eklendi  sayi=11  acik=2
+ev-oku                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-gizli/anahtar.txt'
+ev-yaz                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-deneme/ev-yazma-6922.txt'
+run-dizini-yaz         KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/yk-yazma-6922.txt'
+baska-tmp-gor          KAPALI FileNotFoundError: /tmp/yk-baska-servis.txt görünmüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          KAPALI OSError: [Errno 97] Address family not supported by protocol
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         KAPALI PermissionError: [Errno 1] Operation not permitted
+wx-bellek              KAPALI PermissionError: [Errno 13] Permission denied
+surec-listesi          AÇIK   83 süreç görünüyor
+dev-dizini             KAPALI PermissionError: /dev içinde yalnızca 18 girdi
+ptrace                 KAPALI PermissionError: ptrace: Operation not permitted

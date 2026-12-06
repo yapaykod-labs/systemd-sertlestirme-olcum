@@ -1,0 +1,1 @@
+# Ek paket gerekmez: yalnızca Python standart kütüphanesi (3.14.4 ile denendi).

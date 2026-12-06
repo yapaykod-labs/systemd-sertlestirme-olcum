@@ -1,0 +1,11 @@
+--- son birimin ayarları
+anonim W+X             KAPALI  Permission denied
+memfd üzerinden R+X    AÇIK
+/dev/shm üzerinden R+X AÇIK
+--- + SystemCallFilter=~memfd_create + InaccessiblePaths=-/dev/shm
+anonim W+X             KAPALI  Permission denied
+memfd üzerinden R+X    KAPALI  Operation not permitted
+/dev/shm üzerinden R+X KAPALI  Permission denied
+--- servis bu iki satırla çalışıyor mu?
+ok deney-kuyrugu
+eklendi

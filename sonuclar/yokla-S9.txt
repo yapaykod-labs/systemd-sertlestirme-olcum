@@ -1,0 +1,12 @@
+ev-oku                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-gizli/anahtar.txt'
+ev-yaz                 KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/home/<kullanici>/yk-deneme/ev-yazma-6685.txt'
+run-dizini-yaz         KAPALI FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/yk-yazma-6685.txt'
+baska-tmp-gor          KAPALI FileNotFoundError: /tmp/yk-baska-servis.txt görünmüyor
+tcp-127-baglan         AÇIK   127.0.0.1:18999 bağlandı
+netlink-soket          KAPALI OSError: [Errno 97] Address family not supported by protocol
+setuid-sudo            KAPALI PermissionError: sudo: The "no new privileges" flag is set, which prevents sudo from running as root.
+user-namespace         KAPALI PermissionError: [Errno 1] Operation not permitted
+wx-bellek              KAPALI PermissionError: [Errno 13] Permission denied
+surec-listesi          AÇIK   83 süreç görünüyor
+dev-dizini             KAPALI PermissionError: /dev içinde yalnızca 18 girdi
+ptrace                 KAPALI PermissionError: ptrace: Operation not permitted
