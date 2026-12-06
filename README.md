@@ -1,7 +1,7 @@
 # systemd servis sertleştirme ölçümü
 
 Küçük bir HTTP servisini on değişiklikle, başlangıç dahil 11 aşamada sertleştirip her aşamada üç şeye baktık: `systemd-analyze security --offline` puanı, servisin hâlâ çalışıp çalışmadığı ve servisin içinden çalışan 12 denemelik bir "ele geçirilmiş süreç" yoklamasının neleri hâlâ yapabildiği. Ayrıca puanın yanıldığı tek satırlık değişiklikleri, `MemoryDenyWriteExecute` atlatmasını ve sandbox'ın başlatma/istek süresine etkisini ölçtük. Ölçümlerin anlatımı ve yorumları YapayKod'daki makalede:
-Makale: MAKALE_URL
+Makale: https://yapaykod.com/t/78
 
 Bu depo, makaledeki her sayıyı ve her çıktıyı kendi Linux makinende yeniden üretebilmen için var.
 
